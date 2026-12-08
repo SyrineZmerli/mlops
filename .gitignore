@@ -3,5 +3,4 @@ __pycache__/
 mlruns/
 mlflow.db
 *.pkl
-
 model/
